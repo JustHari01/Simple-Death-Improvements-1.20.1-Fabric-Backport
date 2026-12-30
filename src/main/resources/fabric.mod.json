@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "simple_death_improvements",
+  "version": "1.4.1+1.20.1-unofficial.1",
+  "name": "Simple Death Improvements (UNOFFICIAL)",
+  "description": "Less frustrating deaths - no item despawn, no item splatter, item safeguards and more",
+  "authors": [
+    "pajic"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Simple-Death-Improvements-1.20.1-Fabric-Backport"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "me.pajic.simpledeathimprovements.Main"
+    ]
+  },
+  "mixins": [
+    "simple_death_improvements.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "fabricloader": ">=0.16.14"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}
