@@ -6,7 +6,7 @@ By default, players drop 80% of their XP. Explosion protection applies to **all 
 
 ### Setup
 
-Install on a Fabric 1.20.1 server with Fabric Loader 0.16.14 or newer and [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api). For single-player, install in your local Fabric profile. Back up your world before trying the Alpha. Avoid combining with other mods that manage death drops.
+Install on a Fabric 1.20.1 server with Fabric Loader 0.16.14 or newer and [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api). For single-player, install in your local Fabric profile. Back up your world before trying this backport. Avoid combining with other mods that manage death drops.
 
 Edit `config/simple_death_improvements.json` while the server is stopped, then restart. This backport uses a JSON file for configuration.
 
@@ -23,4 +23,3 @@ Unofficial backport by JustHari01 based on [Simple Death Improvements by pajic](
 
 Place the [Fabric 1.20.1 Accessories beta 49 jar](https://cdn.modrinth.com/data/jtmvUHXj/versions/mee7rWXz/accessories-fabric-1.0.0-beta.49%2B1.20.1.jar) at `libs/accessories.jar` as a compile-only dependency. SHA-256 is `e7e561b2ac80ce3ef3dd0e03b6171c32a8c4c2745eeccd026c2216ef4be095ee`. Run `gradle build` using Gradle 8.14.3 and JDK 21. The output in build/libs targets Java 17.
 
-AI tools assisted with porting, testing, icon design and documentation.
